@@ -1,0 +1,21 @@
+<p>Every construct here is on the explicit "Not supported" list in the org-support guide. The contract is not that we handle them — it is that they degrade predictably and never crash the build.</p>
+<h2 id="babel">Babel</h2>
+<pre><code class="language-sh highlight"><span class="source shell bash"><span class="meta function-call shell"><span class="support function echo shell">echo</span></span><span class="meta function-call arguments shell"> <span class="string quoted double shell"><span class="punctuation definition string begin shell">&quot;</span>the block renders; :results is never executed<span class="punctuation definition string end shell">&quot;</span></span></span></span></code></pre>
+<h2 id="table-formulas">Table formulas</h2>
+<table>
+<thead>
+<tr><th>item</th><th>cost</th></tr>
+</thead>
+<tbody>
+<tr><td>a</td><td>1</td></tr>
+<tr><td>b</td><td>2</td></tr>
+</tbody>
+</table>
+<h2 id="latex">LaTeX</h2>
+<p>Inline math $x^2 + y^2$ and a display block:</p>
+<p>\begin{equation} E = mc^2 \end{equation}</p>
+<h2 id="macros-and-radio-targets">Macros and radio targets</h2>
+<p>A macro call {{{author}}} and a &lt;&lt;&lt;radio target&gt;&gt;&gt; stay literal.</p>
+<h2 id="drawers">Drawers</h2>
+<h2 id="unknown-entities">Unknown entities</h2>
+<p>An entity org does not know, \notanentity, stays literal.</p>

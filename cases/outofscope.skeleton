@@ -1,0 +1,68 @@
+<p>
+"Every construct here is on the explicit \"Not supported\" list in the org-support guide. The contract is not that we handle them — it is that they degrade predictably and never crash the build."
+</p>
+<h2>
+"Babel"
+</h2>
+<pre>
+<code>
+"echo \"the block renders; :results is never executed\""
+</code>
+</pre>
+<h2>
+"Table formulas"
+</h2>
+<table>
+<thead>
+<tr>
+<th>
+"item"
+</th>
+<th>
+"cost"
+</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+"a"
+</td>
+<td>
+"1"
+</td>
+</tr>
+<tr>
+<td>
+"b"
+</td>
+<td>
+"2"
+</td>
+</tr>
+</tbody>
+</table>
+<h2>
+"LaTeX"
+</h2>
+<p>
+"Inline math $x^2 + y^2$ and a display block:"
+</p>
+<p>
+"\\begin{equation} E = mc^2 \\end{equation}"
+</p>
+<h2>
+"Macros and radio targets"
+</h2>
+<p>
+"A macro call {{{author}}} and a <<<radio target>>> stay literal."
+</p>
+<h2>
+"Drawers"
+</h2>
+<h2>
+"Unknown entities"
+</h2>
+<p>
+"An entity org does not know, \\notanentity, stays literal."
+</p>
