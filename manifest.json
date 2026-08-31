@@ -32,6 +32,12 @@
       "note": "Heading anatomy, including the negatives: 'TODOs' is not a keyword, a bare 'DONE' has no title."
     },
     {
+      "name": "listblocks",
+      "constructs": ["src-block-in-list-item", "example-block-in-list-item", "quote-block-in-list-item", "table-in-list-item", "sublist-with-block", "multi-paragraph-item"],
+      "scope": "in",
+      "note": "Block-level elements inside list items — the case a paragraphs-only item model gets wrong, folding #+begin_src into the item's prose."
+    },
+    {
       "name": "lists",
       "constructs": ["nested-unordered", "ordered-list", "nested-ordered", "checkbox", "checkbox-partial", "description-list", "inline-markup-in-term", "multi-paragraph-item"],
       "scope": "in",
